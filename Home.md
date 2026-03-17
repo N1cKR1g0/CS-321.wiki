@@ -1,8 +1,8 @@
-# # CS-321 wiki
-### ### UML diagram
+ # CS-321 wiki
+### UML diagram
 <img width="842" height="1212" alt="Untitled_Diagram drawio" src="https://github.com/user-attachments/assets/cf799b6c-0dee-4aed-94cf-28cbd6149d7d" />
 <img width="842" height="1212" alt="Untitled_Diagram drawio" src="https://github.com/user-attachments/assets/cf799b6c-0dee-4aed-94cf-28cbd6149d7d" />
-### ### Use cases
+### Use cases
 * * Enter text: allows the user to enter text into the editor
 * * Format text: text can be formatted with the expected word editor features
 * * Save text: text can be saved locally
