@@ -12,8 +12,8 @@
 * Import text: text can be imported from a word document or text file.
 * Paste text: text can be pasted into the word feild
 * Export text: text can be exported into docx, txt, html or md.
-* * Update graph: there is a UI element to manually update the graph
-* * View graph: graph can be viewed while text is written.
-* * Edit graph: user can change the node color, shape and text
-* * Import graph: import a graph from a csv or json file.
-* * Export graph: export graph to csv or json.  
+* Update graph: there is a UI element to manually update the graph
+* View graph: graph can be viewed while text is written.
+* Edit graph: user can change the node color, shape and text
+* Import graph: import a graph from a csv or json file.
+* Export graph: export graph to csv or json.  
