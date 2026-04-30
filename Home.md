@@ -1,7 +1,7 @@
  # CS-321 wiki
 ### UML diagram
 <img width="842" height="1212" alt="Untitled_Diagram drawio" src="https://github.com/user-attachments/assets/cf799b6c-0dee-4aed-94cf-28cbd6149d7d" />
-<img width="692" height="300" alt="image" src="https://github.com/user-attachments/assets/492d9c71-dea3-43ad-8fcd-91d1cfba5935" />
+<img width="692" height="500" alt="image" src="https://github.com/user-attachments/assets/492d9c71-dea3-43ad-8fcd-91d1cfba5935" />
 
 
 ### Use cases
@@ -19,7 +19,7 @@
 * Import graph: import a graph from a csv or json file.
 * Export graph: export graph to csv or json.  
 ### Consolidated Storyboard 
-<img width="2280" height="3012" alt="CamScanner 4-29-26 21 42(1)n" src="https://github.com/user-attachments/assets/7febf830-701d-4d21-bf54-05ef8acd5abf" />
+<img width="1280" height="1012" alt="CamScanner 4-29-26 21 42(1)n" src="https://github.com/user-attachments/assets/7febf830-701d-4d21-bf54-05ef8acd5abf" />
 
 
 ### MVP Challenges
