@@ -1,22 +1,21 @@
 # CS-321 wiki
-### Use Case Diagram
-<img alt="image" src="https://github.com/user-attachments/assets/492d9c71-dea3-43ad-8fcd-91d1cfba5935" />
+## Use Case 
+### Diagram
+<img alt="image" src="https://github.com/user-attachments/assets/ec86688e-3fef-4169-b33f-0aa661bdc635"/>
 
-
-### Use cases
-
+### Description
 * Enter text: allows the user to enter text into the editor
 * Format text: text can be formatted with the expected word editor features
-* Save text: text can be saved locally
+* Save text: text can be saved locally and automatically
 * View text: text can be viewed while being written
-* Import text: text can be imported from a word document or text file.
-* Paste text: text can be pasted into the word feild
-* Export text: text can be exported into docx, txt, html or md.
-* Update graph: there is a UI element to manually update the graph
+* Paste text: text, formatted or plain, can be pasted into the text editor
+* Update graph: A UI element to automatically update the graph upon new changes in text editor
 * View graph: graph can be viewed while text is written.
-* Edit graph: user can change the node color, shape and text
-* Import graph: import a graph from a csv or json file.
-* Export graph: export graph to csv or json.  
+* Edit graph: user can zoom, pan, and move the whole graph
+* Export graph: export graph to png image file or json-based text file.
+
+
+
 ### Consolidated Storyboard 
 <img width="580" height="612" alt="CamScanner 4-29-26 21 42(1)n" src="https://github.com/user-attachments/assets/7febf830-701d-4d21-bf54-05ef8acd5abf" />
 
