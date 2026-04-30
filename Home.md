@@ -36,6 +36,8 @@ Nick - HTML regarding to tinymce, mindmapService.js buildHierarchy(), BuildMindm
 
 Rafael - UI.js (openExportModal(), closeExportModal(), exportAsPNG(), exportAsJSON(), bindEvents()), style.css (body, layout, title, mindmap panel)
 
+Albert - firebaseService.js:  init(), assertReady(), saveDocument(), loadDocument(), listRecentDocuments(). Additionally some of mindMapService as well as some CSS visual changes. Set up Firestore and API key for self hosting the app
+
 ### Design Diagrams
 
 Conceptual design diagram for the node js business layer
