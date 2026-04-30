@@ -90,3 +90,6 @@ Sequence diagram for loadSharedDocument() in ui.js
 
 <img width="1826" height="2018" alt="ui_loadshared" src="https://github.com/user-attachments/assets/4e93b32a-a765-45c2-9d52-bb39e1b7631c" />
 
+Concept diagram for exporting
+
+<img width="851" height="546" alt="Screenshot 2026-04-30 at 1 37 02 PM" src="https://github.com/user-attachments/assets/e2a13207-4b12-4205-8228-efd0973afba4" />
