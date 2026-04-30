@@ -25,6 +25,13 @@ The primary challenge we faced in deciding which technologies and design to appl
 
 ### Technologies Used
 The frontend uses HTML for the structure of the product, CSS to upgrade the layout and interface, and JavaScript to handle application logic. The TinyMCE API provides the text editor that takes notes from the user so that the headers can be scraped to form the mind map, whose hierarchy and visualization is handled using D3. Firebase is used for the database backend. We use a layered architecture pattern with UI, application, and persistence layers that each handle unique aspects of the product's implementation
+
+### Software Reuse
+Our product implements software reuse by using the TinyMCE API as a framework that serves as the text editor for MindScribe 321. The main founders and authors of TinyMCE include Johan Sorlin, Joakim Lindkvist, and Andrew Roberts. This software reuse was beneficial as it conveniently provided us with a reliable text editing tool that allows MindScribe 321 to organize notes into mind maps.
+
+### Code Contributions by Member
+Hani - UI.js (initEditor(), onContentChange(), saveDocument(), extractTitle(), setSaveStatus(), loadSharedDocument())
+
 ### Design Diagrams
 
 Conceptual design diagram for the node js business layer
