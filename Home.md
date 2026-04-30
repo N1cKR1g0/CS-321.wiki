@@ -1,7 +1,6 @@
 ![alt](url) # CS-321 wiki
-### UML diagram
-<img width="842" height="1212" alt="Untitled_Diagram drawio" src="https://github.com/user-attachments/assets/cf799b6c-0dee-4aed-94cf-28cbd6149d7d" />
-<img width="592" height="650" alt="image" src="https://github.com/user-attachments/assets/492d9c71-dea3-43ad-8fcd-91d1cfba5935" />
+### Use Case Diagram
+<img alt="image" src="https://github.com/user-attachments/assets/492d9c71-dea3-43ad-8fcd-91d1cfba5935" />
 
 
 ### Use cases
