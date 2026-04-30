@@ -28,13 +28,21 @@ The primary challenge we faced in deciding which technologies and design to appl
 ### Technologies Used
 The frontend uses HTML for the structure of the product, CSS to upgrade the layout and interface, and JavaScript to handle application logic. The TinyMCE API provides the text editor that takes notes from the user so that the headers can be scraped to form the mind map, whose hierarchy and visualization is handled using D3. Firebase is used for the database backend. We use a layered architecture pattern with UI, application, and persistence layers that each handle unique aspects of the product's implementation
 ### Design Diagrams
+
 Conceptual design diagram for the node js business layer
+
 <img width="691" height="691" alt="concept" src="https://github.com/user-attachments/assets/fdf82439-9091-4369-838e-d0b7c750ea82" />
+
 Class diagram for (contributed part) mindmapService
+
 <img width="1091" height="532" alt="spec" src="https://github.com/user-attachments/assets/ee8afb1d-2460-4a00-b6b8-a8b291ac355e" />
+
 Sequence diagram for inter layer interaction
+
 <img width="431" height="542" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/1844e55d-7dec-4bcf-943a-049f47dca641" />
+
 Conceptual diagram for layer interaction
+
 <img width="941" height="941" alt="structure" src="https://github.com/user-attachments/assets/c2520b0e-449c-46b2-b777-be33ba252062" />
 
 
