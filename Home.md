@@ -74,3 +74,19 @@ Sequence diagram for exportAsPNG() in ui.js
 
 <img width="851" height="546" alt="Screenshot 2026-04-30 at 3 33 42 AM" src="https://github.com/user-attachments/assets/8b375450-f934-40e3-a0d3-900a906ee6e9" />
 
+Conceptual layer interaction diagram for Hani's code contributions
+
+<img width="680" height="760" alt="ui_concepts" src="https://github.com/user-attachments/assets/293374a7-732d-468c-a257-7e5034cff369" />
+
+Detailed diagram for Hani's code contributions
+
+<img width="770" height="1007" alt="ui_detailed" src="https://github.com/user-attachments/assets/d1ca1134-fc4f-46cd-b61f-4eb28f1ad889" />
+
+Sequence diagram for onContentChange() in ui.js
+
+<img width="1932" height="1964" alt="ui_content" src="https://github.com/user-attachments/assets/a34b8ef8-8a4f-45f0-9c0b-311432378479" />
+
+Sequence diagram for loadSharedDocument() in ui.js
+
+<img width="1826" height="2018" alt="ui_loadshared" src="https://github.com/user-attachments/assets/4e93b32a-a765-45c2-9d52-bb39e1b7631c" />
+
