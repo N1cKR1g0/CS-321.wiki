@@ -59,4 +59,11 @@ Sequence diagram for the loadDocument() function in the FirebaseService persiste
 
 <img width="1358" height="768" alt="image" src="https://github.com/user-attachments/assets/455d8ec8-d550-4ce5-829d-9b7fa711fa67" />
 
+Sequence diagram for exportAsJSON() in ui.js 
+
+<img width="851" height="546" alt="Screenshot 2026-04-30 at 2 56 27 AM" src="https://github.com/user-attachments/assets/b5d92332-12ed-4dc4-a6d2-b1524aa88304" />
+
+Sequence diagram for exportAsPNG() in ui.js
+
+<img width="851" height="546" alt="Screenshot 2026-04-30 at 3 33 42 AM" src="https://github.com/user-attachments/assets/8b375450-f934-40e3-a0d3-900a906ee6e9" />
 
