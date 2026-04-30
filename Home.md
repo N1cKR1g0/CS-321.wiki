@@ -31,6 +31,7 @@ Our product implements software reuse by using the TinyMCE API as a framework th
 
 ### Code Contributions by Member
 Hani - UI.js (initEditor(), onContentChange(), saveDocument(), extractTitle(), setSaveStatus(), loadSharedDocument())
+
 Nick - HTML regarding to tinymce, mindmapService.js buildHierarchy(), BuildMindmapFromContent() and countNodes().
 ### Design Diagrams
 
