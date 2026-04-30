@@ -90,11 +90,11 @@ Detailed diagram for Hani's code contributions
 
 Sequence diagram for onContentChange() in ui.js
 
-<img width="1932" height="1964" alt="ui_content" src="https://github.com/user-attachments/assets/a34b8ef8-8a4f-45f0-9c0b-311432378479" />
+<img width="1932" height="1064" alt="ui_content" src="https://github.com/user-attachments/assets/a34b8ef8-8a4f-45f0-9c0b-311432378479" />
 
 Sequence diagram for loadSharedDocument() in ui.js
 
-<img width="1826" height="2018" alt="ui_loadshared" src="https://github.com/user-attachments/assets/4e93b32a-a765-45c2-9d52-bb39e1b7631c" />
+<img width="1826" height="1018" alt="ui_loadshared" src="https://github.com/user-attachments/assets/4e93b32a-a765-45c2-9d52-bb39e1b7631c" />
 
 Concept diagram for exporting
 
