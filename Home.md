@@ -18,6 +18,8 @@
 * Edit graph: user can change the node color, shape and text
 * Import graph: import a graph from a csv or json file.
 * Export graph: export graph to csv or json.  
+### Consolidated Storyboard 
+<img width="2280" height="3012" alt="image" src="https://github.com/user-attachments/assets/45297f80-7738-4c25-b146-e522766f6182" />
 
 ### MVP Challenges
 The primary challenge we faced in deciding which technologies and design to apply towards the MVP was choosing to implement our product either as a web app or as an extension. As both implementations are realistically achievable for our product, the debate centered on which choice is easier and more efficient. The main case for the web app was an easier implementation to go off of as our text editor API creates the basis for a web app, while an extension would allow us greater freedom in writing the code to fit our needs in the event the API’s restrictions limit us. After discussing, we ultimately decided based off of our personal expertise and schedules to go with a web app for its simpler implementation, while leaving the possibility of switching to an extension open in case our product calls for it as the development process continues.
