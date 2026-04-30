@@ -33,6 +33,9 @@ Our product implements software reuse by using the TinyMCE API as a framework th
 Hani - UI.js (initEditor(), onContentChange(), saveDocument(), extractTitle(), setSaveStatus(), loadSharedDocument())
 
 Nick - HTML regarding to tinymce, mindmapService.js buildHierarchy(), BuildMindmapFromContent() and countNodes().
+
+Rafael - UI.js (openExportModal(), closeExportModal(), exportAsPNG(), exportAsJSON(), bindEvents()), style.css (body, layout, title, mindmap panel)
+
 ### Design Diagrams
 
 Conceptual design diagram for the node js business layer
