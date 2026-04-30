@@ -1,4 +1,4 @@
-![alt](url) # CS-321 wiki
+# CS-321 wiki
 ### Use Case Diagram
 <img alt="image" src="https://github.com/user-attachments/assets/492d9c71-dea3-43ad-8fcd-91d1cfba5935" />
 
