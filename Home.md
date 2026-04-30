@@ -19,7 +19,7 @@
 * Import graph: import a graph from a csv or json file.
 * Export graph: export graph to csv or json.  
 ### Consolidated Storyboard 
-<img width="580" height="512" alt="CamScanner 4-29-26 21 42(1)n" src="https://github.com/user-attachments/assets/7febf830-701d-4d21-bf54-05ef8acd5abf" />
+<img width="580" height="612" alt="CamScanner 4-29-26 21 42(1)n" src="https://github.com/user-attachments/assets/7febf830-701d-4d21-bf54-05ef8acd5abf" />
 
 
 ### MVP Challenges
