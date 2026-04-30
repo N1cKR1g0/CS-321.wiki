@@ -1,4 +1,4 @@
- # CS-321 wiki
+![alt](url) # CS-321 wiki
 ### UML diagram
 <img width="842" height="1212" alt="Untitled_Diagram drawio" src="https://github.com/user-attachments/assets/cf799b6c-0dee-4aed-94cf-28cbd6149d7d" />
 <img width="592" height="650" alt="image" src="https://github.com/user-attachments/assets/492d9c71-dea3-43ad-8fcd-91d1cfba5935" />
@@ -45,6 +45,20 @@ Conceptual diagram for layer interaction
 
 <img width="941" height="941" alt="structure" src="https://github.com/user-attachments/assets/c2520b0e-449c-46b2-b777-be33ba252062" />
 
+Conceptual class diagram for the FirebaseService persistence layer
 
+<img width="1410" height="752" alt="image" src="https://github.com/user-attachments/assets/68cacf60-3bb9-4fb6-8dbe-b9ef54bb3ece" />
+
+Detailed class diagram for the FirebaseService persistence layer
+
+<img width="1152" height="919" alt="image" src="https://github.com/user-attachments/assets/0571902c-1643-48fe-9f32-004659ed1528" />
+
+Sequence diagram for the saveDocument() function in the FirebaseService persistence layer
+
+<img width="1390" height="768" alt="image" src="https://github.com/user-attachments/assets/eb53d067-9790-4e69-9137-5a4783ab7563" />
+
+Sequence diagram for the loadDocument() function in the FirebaseService persistence layer
+
+<img width="1358" height="768" alt="image" src="https://github.com/user-attachments/assets/455d8ec8-d550-4ce5-829d-9b7fa711fa67" />
 
 
