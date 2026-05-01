@@ -31,7 +31,7 @@ The frontend uses **HTML** for the structure of the product, **CSS** to upgrade 
 * Albert - firebaseService.js:  init(), assertReady(), saveDocument(), loadDocument(), listRecentDocuments(). Additionally some of mindMapService as well as some CSS visual changes. Set up Firestore and API key for self hosting the app
 * Hoang - UI.js (init, renderMindmap, resetMindMap, enablePanZoom, renderTree, renderTreeSection, drawTreeLinks, drawNodes, writeTexts, drawTextContainer) and type.css additional visual changes
 
-## Design Diagrams
+# Design Diagrams
 
 - Conceptual design diagram for the node js business layer
 
