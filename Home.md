@@ -28,8 +28,8 @@ The frontend uses **HTML** for the structure of the product, **CSS** to upgrade 
 * Hani - UI.js (initEditor(), onContentChange(), saveDocument(), extractTitle(), setSaveStatus(), loadSharedDocument())
 * Nick - HTML regarding to tinymce, mindmapService.js buildHierarchy(), BuildMindmapFromContent() and countNodes().
 * Rafael - UI.js (openExportModal(), closeExportModal(), exportAsPNG(), exportAsJSON(), bindEvents()), style.css (body, layout, title, mindmap panel)
-* Albert - firebaseService.js:  init(), assertReady(), saveDocument(), loadDocument(), listRecentDocuments(). Additionally some of mindMapService as well as some CSS visual changes. Set up Firestore and API key for self hosting the app
-* Hoang - UI.js (init, renderMindmap, resetMindMap, enablePanZoom, renderTree, renderTreeSection, drawTreeLinks, drawNodes, writeTexts, drawTextContainer) and type.css additional visual changes
+* Albert - firebaseService.js: init(), assertReady(), saveDocument(), loadDocument(), listRecentDocuments(). Additionally some of mindMapService as well as some CSS visual changes. Set up Firestore and API key for self-hosting.
+* Hoang - UI.js (init, renderMindmap, resetMindMap, enablePanZoom, renderTree, renderTreeSection, drawTreeLinks, drawNodes, writeTexts, drawTextContainer) and additional visual improvement in type.css file.
 
 # Design Diagrams
 
