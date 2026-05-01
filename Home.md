@@ -16,20 +16,20 @@
 
 
 
-### Consolidated Storyboard 
+## Consolidated Storyboard 
 <img width="580" height="612" alt="CamScanner 4-29-26 21 42(1)n" src="https://github.com/user-attachments/assets/7febf830-701d-4d21-bf54-05ef8acd5abf" />
 
 
-### MVP Challenges
+## MVP Challenges
 The primary challenge we faced in deciding which technologies and design to apply towards the MVP was choosing to implement our product either as a web app or as an extension. As both implementations are realistically achievable for our product, the debate centered on which choice is easier and more efficient. The main case for the web app was an easier implementation to go off of as our text editor API creates the basis for a web app, while an extension would allow us greater freedom in writing the code to fit our needs in the event the API’s restrictions limit us. After discussing, we ultimately decided based off of our personal expertise and schedules to go with a web app for its simpler implementation, while leaving the possibility of switching to an extension open in case our product calls for it as the development process continues.
 
-### Technologies Used
+## Technologies Used
 The frontend uses HTML for the structure of the product, CSS to upgrade the layout and interface, and JavaScript to handle application logic. The TinyMCE API provides the text editor that takes notes from the user so that the headers can be scraped to form the mind map, whose hierarchy and visualization is handled using D3. Firebase is used for the database backend. We use a layered architecture pattern with UI, application, and persistence layers that each handle unique aspects of the product's implementation. Beyond layered and concern separation patterns, we also used a module pattern, service layer pattern, and debouncing pattern for auto-save.
 
-### Software Reuse
+## Software Reusibility
 Our product implements software reuse by using the TinyMCE API as a framework that serves as the text editor for MindScribe 321. The main founders and authors of TinyMCE include Johan Sorlin, Joakim Lindkvist, and Andrew Roberts. This software reuse was beneficial as it conveniently provided us with a reliable text editing tool that allows MindScribe 321 to organize notes into mind maps.
 
-### Code Contributions by Member
+## Code Contributions
 Hani - UI.js (initEditor(), onContentChange(), saveDocument(), extractTitle(), setSaveStatus(), loadSharedDocument())
 
 Nick - HTML regarding to tinymce, mindmapService.js buildHierarchy(), BuildMindmapFromContent() and countNodes().
@@ -38,7 +38,9 @@ Rafael - UI.js (openExportModal(), closeExportModal(), exportAsPNG(), exportAsJS
 
 Albert - firebaseService.js:  init(), assertReady(), saveDocument(), loadDocument(), listRecentDocuments(). Additionally some of mindMapService as well as some CSS visual changes. Set up Firestore and API key for self hosting the app
 
-### Design Diagrams
+Hoang - UI.js (init, renderMindmap, resetMindMap, enablePanZoom, renderTree, renderTreeSection, drawTreeLinks, drawNodes, writeTexts, drawTextContainer) and type.css additional visual changes
+
+## Design Diagrams
 
 Conceptual design diagram for the node js business layer
 
