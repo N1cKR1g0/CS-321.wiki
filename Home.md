@@ -105,5 +105,5 @@ The frontend uses **HTML** for the structure of the product, **CSS** to upgrade 
    * Detailed class diagram:
     <img src="https://github.com/user-attachments/assets/241b3c55-c87d-4969-a5dc-1a65d0cefa78" />
 
-   * Sequence diagrams:
-   
+   * Sequence diagrams:   
+    <img src="https://github.com/user-attachments/assets/debbf01c-8b54-4336-b2fc-2cfd162a34af" />
