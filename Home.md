@@ -96,3 +96,14 @@ The frontend uses **HTML** for the structure of the product, **CSS** to upgrade 
 - UI class diagram
 
 <img width="851" height="546" alt="Screenshot 2026-04-30 at 1 48 10 PM" src="https://github.com/user-attachments/assets/a557132c-1c30-4ee4-8ff8-433ed43cb529" />
+
+- Mind Map Renderer (Graph construction and visualization)
+   * Member: Hoang Anh Quoc Le.
+   * Conceptual class diagram:
+    <img src="https://github.com/user-attachments/assets/2e2b4b64-2314-4391-9633-3335c750ea5f" />
+
+   * Detailed class diagram:
+    <img src="https://github.com/user-attachments/assets/241b3c55-c87d-4969-a5dc-1a65d0cefa78" />
+
+   * Sequence diagrams:
+   
