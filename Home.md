@@ -107,3 +107,5 @@ The frontend uses **HTML** for the structure of the product, **CSS** to upgrade 
 
    * Sequence diagrams:   
     <img src="https://github.com/user-attachments/assets/debbf01c-8b54-4336-b2fc-2cfd162a34af" />
+    <img src="https://github.com/user-attachments/assets/ac9511dc-7931-4c09-bdef-31d6fe451eab" />
+    
